@@ -22,3 +22,37 @@
 #hear-rin-dialog #ps-window .ps-scroll{padding-bottom:max(12px,env(safe-area-inset-bottom))}
 #ps-tray button{min-height:34px}
 }
+
+/* v0.2 layout: isolate controls from Tavern's global button dimensions. */
+#ps-window .ps-title{display:flex;align-items:center;gap:6px;padding:4px 8px}
+#ps-window .ps-title span{flex:1;min-width:0}
+#ps-window .ps-title button{flex:0 0 36px;width:36px;margin:0!important}
+#ps-window .ps-brand{display:flex;align-items:center;gap:8px;padding:8px;flex-wrap:wrap}
+#ps-window .ps-banner{flex:1 1 120px;min-width:0;display:grid;place-items:center;min-height:40px}
+#ps-window .ps-tools{display:flex;gap:5px;margin-left:auto;align-items:center}
+#ps-window nav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;padding:4px}
+#ps-window button{min-width:0!important;max-width:100%;margin:0!important;line-height:1.2!important;white-space:normal;box-sizing:border-box;touch-action:manipulation}
+#ps-window nav button{width:100%;padding:5px 2px!important;font-size:12px}
+#ps-window article{display:flex!important;flex-direction:column;gap:8px;padding:12px 4px;min-width:0}
+#ps-window .ps-post-head{display:grid;grid-template-columns:38px minmax(0,1fr) 40px;gap:8px;align-items:center}
+#ps-window .ps-avatar{width:38px;height:38px}
+#ps-window .ps-author{min-width:0;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:3px}
+#ps-window .ps-author b{color:var(--ps-accent)}
+#ps-window .ps-text{margin:0;overflow-wrap:anywhere}
+#ps-window .ps-meta{display:flex;gap:12px;align-items:center;flex-wrap:nowrap}
+#ps-window .ps-meta button,#ps-window .ps-more{background:none!important;box-shadow:none!important;border:0!important;min-height:36px!important;padding:4px 6px!important;color:var(--ps-accent);font-size:12px}
+#ps-window .ps-more{font-size:21px}
+#ps-window .ps-menu{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px}
+#ps-window .ps-compose{display:flex;flex-direction:column;gap:6px}
+#ps-window .ps-compose-actions{display:flex;justify-content:flex-end;gap:5px}
+#ps-window .ps-comments form input{flex:1;min-width:0;width:0!important}
+#ps-window .ps-comments form button{flex:0 0 44px}
+#ps-window[data-skin="goth"] .ps-banner{background:#121212;color:#fff;border:3px double #eee;font-family:Georgia,serif;min-height:68px}
+#ps-window[data-skin="goth"] .ps-banner b:before,#ps-window[data-skin="goth"] .ps-banner b:after{content:" † ";color:#ddd}
+#ps-window[data-skin="goth"] .ps-banner{background-image:repeating-linear-gradient(45deg,transparent 0 12px,#ffffff12 13px 14px,transparent 15px 25px)}
+#ps-window[data-skin="kawaii"] .ps-banner{background:#f8dce8;color:#9e4d72;border:3px dotted #fff;border-radius:20px;min-height:68px}
+#ps-window[data-skin="kawaii"] .ps-banner b:before,#ps-window[data-skin="kawaii"] .ps-banner b:after{content:" ♡ "}
+#ps-window[data-skin="kawaii"] .ps-avatar{border-radius:12px}
+#ps-window[data-skin="cyber"] .ps-banner{font-family:monospace;border:1px dashed var(--ps-accent)}
+#ps-window[data-skin="cyber"] .ps-banner b:before{content:"// "}
+@media(max-width:700px),(pointer:coarse){#ps-window .ps-brand{gap:4px}#ps-window .ps-title button,#ps-window .ps-more{min-height:44px!important}#ps-window .ps-meta button{min-height:44px!important}#ps-window .ps-banner b{font-size:18px}#ps-window .ps-tools button{font-size:12px}#ps-window nav button{min-height:44px!important}}
