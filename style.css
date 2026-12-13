@@ -56,3 +56,15 @@
 #ps-window[data-skin="cyber"] .ps-banner{font-family:monospace;border:1px dashed var(--ps-accent)}
 #ps-window[data-skin="cyber"] .ps-banner b:before{content:"// "}
 @media(max-width:700px),(pointer:coarse){#ps-window .ps-brand{gap:4px}#ps-window .ps-title button,#ps-window .ps-more{min-height:44px!important}#ps-window .ps-meta button{min-height:44px!important}#ps-window .ps-banner b{font-size:18px}#ps-window .ps-tools button{font-size:12px}#ps-window nav button{min-height:44px!important}}
+
+#ps-window[data-skin="goth"] .ps-banner,#ps-window[data-skin="kawaii"] .ps-banner{flex:0 0 100%;width:100%;height:auto;min-height:0;aspect-ratio:500/55;background-repeat:no-repeat;background-size:100% 100%;background-position:center;border:0;border-radius:0}
+#ps-window[data-skin="goth"] .ps-banner{background-image:url("./assets/gothic.svg")}
+#ps-window[data-skin="kawaii"] .ps-banner{background-image:url("./assets/kawaii.svg")}
+#ps-window[data-skin="goth"] .ps-banner b,#ps-window[data-skin="kawaii"] .ps-banner b{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#ps-window[data-skin="goth"] .ps-tools,#ps-window[data-skin="kawaii"] .ps-tools{justify-content:flex-end}
+#ps-window[data-skin="goth"] article{border-bottom-style:double}
+#ps-window[data-skin="kawaii"] article{border-bottom-style:dashed}
+#ps-window[data-skin="cyber"] article,#ps-window[data-skin="cyber"] .ps-title{font-family:monospace}
+#ps-window .ps-skin-preview{display:block;width:100%;aspect-ratio:500/55;background-size:100% 100%;background-position:center;border:1px solid var(--ps-border);margin-top:5px}
+#ps-window .ps-skin-preview.goth{background-image:url("./assets/gothic.svg")}
+#ps-window .ps-skin-preview.kawaii{background-image:url("./assets/kawaii.svg")}
